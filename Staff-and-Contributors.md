@@ -1,0 +1,73 @@
+# Team
+### Admins
+- Firestarter (Owner) / Artists
+- blackwolf2311
+- Daniexpert
+- fade
+- Faust
+- Razzmann
+### Moderators
+- Malum (bot master)
+### VIP
+- Bluedrake42
+- FLX
+- itold
+- Misterix_max
+- Sacapuss
+- Soundwolf776
+### Coders
+- Alexander
+- Cairodude12
+- Cynoid
+- diammentrodon
+- EnlitHamster
+- Excarto
+- fa9oool20
+- FacticiusVir
+- frankenbeanies
+- Gronank
+- H.M. kvasius VI
+- Ian "enohka"
+- iiihunteriii
+- int
+- joshbright
+- KiwwingSmaws
+- MarinusTau
+- Maxter
+- mbetts
+- Noob
+- Perki566
+- Sachy
+- Sean
+- smokey
+- superscout
+- tduffin
+- TheOrangeGuy
+- Tigga
+- VisanC
+- Zarickan
+- Zhar_to
+### Artists, Sound FX, and Music
+- AKA_DeltaSierra
+- Andor
+- Apsel Friedrich
+- Arg0n27
+- Asterozoa
+- Demo_Tape
+- Enderla
+- gpick
+- JED89
+- JMR120600
+- Lazyscone
+- Legal Disclaimer
+- mike
+- Mr.Grump
+- Odzi
+- Sachy
+- smokey
+- snipermakedonski
+- Spectre
+- ThePriyad
+- wirpy
+- SPITFIRE
+- THUND3RSTICKZ
